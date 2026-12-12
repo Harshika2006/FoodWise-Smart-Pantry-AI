@@ -94,6 +94,24 @@ The SQLite database and its tables are initialized automatically when running `a
 - Suggest missing ingredients and generate shopping lists.
 - Add expiry reminders.
 
+## Application Screenshots
+
+### Welcome Page
+![Welcome Page](ss/front%20page.PNG)
+
+### Dashboard
+![Dashboard](ss/dashboard.PNG)
+
+### Pantry Management
+![Pantry Management](ss/pantry.PNG)
+
+### Meal Recommendations
+![Meal Recommendations](ss/recipe.PNG)
+
+### Receipt Scanner
+![Receipt Scanner](ss/scan%20receipt.PNG)
+
+
 ## Author
 
 Harshika Mishra
