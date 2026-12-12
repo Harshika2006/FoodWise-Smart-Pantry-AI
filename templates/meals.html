@@ -1,0 +1,95 @@
+
+
+{% extends "app_shell.html" %}
+
+{% block title %}Meal Recommendations — FoodWise{% endblock %}
+
+{% block app_content %}
+<div class="recipe-grid all-recipes" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;"></div>
+
+<div class="meals-page">
+    <div class="meals-heading">
+        <div>
+            <h2>Meal Recommendations</h2>
+            <p>Delicious meals made with ingredients in your pantry.</p>
+        </div>
+    </div>
+
+    <section class="recipe-grid all-recipes">
+
+        {% for meal in recommendations %}
+
+        <article class="recipe-card {% if meal.best_match %}best-match{% endif %}">
+
+            <div class="recipe-art">
+                {{ ['🥗','🍲','🥙','🍛','🥘'][loop.index0 % 5] }}
+            </div>
+
+            <div class="recipe-body">
+
+                <div class="recipe-labels">
+                    {% if meal.best_match %}
+                        <span class="best-match-badge">★ BEST MATCH</span>
+                    {% endif %}
+
+                    {% if meal.soon_matches %}
+                        <span class="recipe-kicker">
+                            ✦ USE SOON: {{ meal.soon_matches|join(', ') }}
+                        </span>
+                    {% else %}
+                        <span class="recipe-kicker">PANTRY MATCH</span>
+                    {% endif %}
+                </div>
+
+                <h3>{{ meal.name }}</h3>
+
+                <p class="recipe-ingredients">
+                    <strong>Ingredients:</strong>
+                    {{ meal.ingredients }}
+                </p>
+
+                <div class="matched-ingredients">
+                    <strong>In your pantry:</strong>
+                    {{ meal.matched|join(', ') if meal.matched else 'No matching ingredients listed' }}
+                </div>
+
+                {% if meal.match_percent is defined %}
+                    <p class="match-coverage">
+                        Pantry ingredient coverage:
+                        <strong>{{ meal.match_percent }}%</strong>
+                    </p>
+                {% endif %}
+
+                <div class="recipe-meta">
+                    <span>
+                        ⏱ Prep
+                        {{ meal.prep if meal.prep and meal.prep|string != 'nan' else '—' }} min
+                    </span>
+
+                    <span>
+                        🍳 Cook
+                        {{ meal.cook if meal.cook and meal.cook|string != 'nan' else '—' }} min
+                    </span>
+                </div>
+
+                {% if meal.cuisine and meal.cuisine|string != 'nan' %}
+                    <span class="cuisine-tag">{{ meal.cuisine }}</span>
+                {% endif %}
+
+            </div>
+        </article>
+
+        {% else %}
+
+        <div class="no-recipes">
+            <div>🥗</div>
+            <h3>No matching recipes yet</h3>
+            <p>Add more ingredients to your pantry to discover meals.</p>
+        </div>
+
+        {% endfor %}
+
+    </section>
+</div>
+</div>
+{% endblock %}

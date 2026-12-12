@@ -1,0 +1,256 @@
+﻿name,ingredients,diet,prep_time,cook_time,flavor_profile,course,ingredients_normalized,ingredient_type_tags
+Balu shahi,"Maida flour, yogurt, oil, sugar",vegetarian,45,25,sweet,dessert,maida flour | yogurt | oil | sugar,other | other | other | other
+Boondi,"Gram flour, ghee, sugar",vegetarian,80,30,sweet,dessert,gram flour | ghee | sugar,other | other | other
+Gajar ka halwa,"Carrots, milk, sugar, ghee, cashews, raisins",vegetarian,15,60,sweet,dessert,carrots | dairy milk | sugar | ghee | cashews | raisins,other | dairy_milk | other | other | other | other
+Ghevar,"Flour, ghee, kewra, milk, clarified butter, sugar, almonds, pistachio, saffron, green cardamom",vegetarian,15,30,sweet,dessert,flour | ghee | kewra | dairy milk | clarified butter | sugar | almonds | pistachio | saffron | green cardamom,other | other | other | dairy_milk | other | other | other | other | other | other
+Gulab jamun,"Milk powder, plain flour, baking powder, ghee, milk, sugar, water, rose water",vegetarian,15,40,sweet,dessert,dairy dairy milk powder | plain flour | baking powder | ghee | dairy milk | sugar | water | rose water,dairy_milk | other | other | other | dairy_milk | other | other | other
+Imarti,"Sugar syrup, lentil flour",vegetarian,10,50,sweet,dessert,sugar syrup | lentil flour,other | other
+Jalebi,"Maida, corn flour, baking soda, vinegar, curd, water, turmeric, saffron, cardamom",vegetarian,10,50,sweet,dessert,maida | corn flour | baking soda | vinegar | curd | water | turmeric | saffron | cardamom,other | other | other | other | other | other | other | other | other
+Kaju katli,"Cashews, ghee, cardamom, sugar",vegetarian,10,20,sweet,dessert,cashews | ghee | cardamom | sugar,other | other | other | other
+Kalakand,"Milk, cottage cheese, sugar",vegetarian,20,30,sweet,dessert,dairy milk | cottage cheese | sugar,dairy_milk | other | other
+Kheer,"Milk, rice, sugar, dried fruits",vegetarian,10,40,sweet,dessert,dairy milk | rice | sugar | dried fruits,dairy_milk | other | other | other
+Laddu,"Gram flour, ghee, sugar",vegetarian,10,40,sweet,dessert,gram flour | ghee | sugar,other | other | other
+Lassi,"Yogurt, milk, nuts, sugar",vegetarian,5,5,sweet,dessert,yogurt | dairy milk | nuts | sugar,other | dairy_milk | other | other
+Nankhatai,"Refined flour, besan, ghee, powdered sugar, yoghurt, green cardamom",vegetarian,20,30,sweet,dessert,refined flour | besan | ghee | powdered sugar | yoghurt | green cardamom,other | other | other | other | other | other
+Petha,"Firm white pumpkin, sugar, kitchen lime, alum powder",vegetarian,10,30,sweet,dessert,firm white pumpkin | sugar | kitchen lime | alum powder,other | other | other | other
+Phirni,"Rice, sugar, nuts",vegetarian,30,20,sweet,dessert,rice | sugar | nuts,other | other | other
+Rabri,"Condensed milk, sugar, spices, nuts",vegetarian,10,45,sweet,dessert,condensed dairy dairy milk | sugar | spices | nuts,dairy_milk | other | other | other
+Sheera,"Semolina, ghee, nuts, milk",vegetarian,10,25,sweet,dessert,semolina | ghee | nuts | dairy milk,other | other | other | dairy_milk
+Singori,"Khoa, coconut, molu leaf",vegetarian,10,20,sweet,dessert,khoa | coconut | molu leaf,other | other | other
+Sohan halwa,"Corn flour, ghee, dry fruits",vegetarian,10,60,sweet,dessert,corn flour | ghee | dry fruits,other | other | other
+Sohan papdi,"Gram flour, ghee, sugar, milk, cardamom",vegetarian,-1,60,sweet,dessert,gram flour | ghee | sugar | dairy milk | cardamom,other | other | other | dairy_milk | other
+Chhena jalebi,"Chhena, sugar, ghee",vegetarian,10,50,sweet,dessert,chhena | sugar | ghee,other | other | other
+Chhena kheeri,"Chhena, sugar, milk",vegetarian,-1,60,sweet,dessert,chhena | sugar | dairy milk,other | other | dairy_milk
+Chhena poda,"Sugar, chenna cheese",vegetarian,10,45,sweet,dessert,sugar | chenna cheese,other | other
+Cham cham,"Flour, cream, sugar, saffron, lemon juice, coconut flakes",vegetarian,40,60,sweet,dessert,flour | cream | sugar | saffron | lemon juice | coconut flakes,other | other | other | other | other | other
+Kheer sagar,"Chenna, condensed milk, sugar, saffron, cardamom",vegetarian,25,60,sweet,dessert,chenna | condensed dairy dairy milk | sugar | saffron | cardamom,other | dairy_milk | other | other | other
+Ledikeni,"Chhena, sugar, ghee",vegetarian,45,45,sweet,dessert,chhena | sugar | ghee,other | other | other
+Lyangcha,"Flour, fried milk power, sugar syrup",vegetarian,20,30,sweet,dessert,flour | fried dairy dairy milk powder | sugar syrup,other | dairy_milk | other
+Malapua,"Yoghurt, refined flour, ghee, fennel seeds",vegetarian,10,120,sweet,dessert,yoghurt | refined flour | ghee | fennel seeds,other | other | other | other
+Mihidana,"Besan flour, sugar, ghee",vegetarian,15,30,sweet,dessert,besan flour | sugar | ghee,other | other | other
+Misti doi,"Milk, jaggery",vegetarian,480,30,sweet,dessert,dairy milk | jaggery,dairy_milk | other
+Pantua,"Chhena, sugar, ghee, flour",vegetarian,45,45,sweet,dessert,chhena | sugar | ghee | flour,other | other | other | other
+Pithe,"Rice flour, wheat flour",vegetarian,15,35,sweet,dessert,rice flour | wheat flour,other | other
+Rasabali,"Chenna, sweetened milk",vegetarian,15,30,sweet,dessert,chenna | sweetened dairy dairy milk,other | dairy_milk
+Ras malai,"Chhena, reduced milk, pistachio",vegetarian,180,60,sweet,dessert,chhena | reduced dairy dairy milk | pistachio,other | dairy_milk | other
+Rasgulla,"Chhena, sugar, cardamom",vegetarian,10,90,sweet,dessert,chhena | sugar | cardamom,other | other | other
+Sandesh,"Milk, sugar, saffron, cardamom",vegetarian,30,20,sweet,dessert,dairy milk | sugar | saffron | cardamom,dairy_milk | other | other | other
+Adhirasam,"Rice flour, jaggery, ghee, vegetable oil, elachi",vegetarian,10,50,sweet,dessert,rice flour | jaggery | ghee | vegetable oil | elachi,other | other | other | other | other
+Ariselu,"Rice flour, jaggery, ghee",vegetarian,15,75,sweet,dessert,rice flour | jaggery | ghee,other | other | other
+Bandar laddu,"Besan, jaggery, cardamom powder, ghee, cashews and raisins, jaggery syrup, sugar",vegetarian,5,35,sweet,dessert,besan | jaggery | cardamom powder | ghee | cashews and raisins | jaggery syrup | sugar,other | other | other | other | other | other | other
+Chikki,"Peanuts, jaggery",vegetarian,10,20,sweet,dessert,peanuts | jaggery,other | other
+Dharwad pedha,"Milk, Sugar, Dharwadi buffalo milk",vegetarian,20,60,sweet,dessert,dairy milk | sugar | dharwadi buffalo dairy milk,dairy_milk | other | dairy_milk
+Double ka meetha,"Loaf bread, milk",vegetarian,20,30,sweet,dessert,loaf bread | dairy milk,other | dairy_milk
+Gavvalu,"Rice flour, sugar, salt, ghee, semolina",vegetarian,10,30,sweet,dessert,rice flour | sugar | salt | ghee | semolina,other | other | other | other | other
+Kakinada khaja,"Wheat flour, sugar",vegetarian,10,30,sweet,dessert,wheat flour | sugar,other | other
+Kuzhi paniyaram,"Black lentils, rice",vegetarian,10,20,sweet,dessert,black lentils | rice,other | other
+Mysore pak,"Besan flour, semolina, mung bean, jaggery, coconut, skimmed milk powder, sugar, ghee",vegetarian,5,20,sweet,dessert,besan flour | semolina | mung bean | jaggery | coconut | skimmed dairy dairy dairy milk powder | sugar | ghee,other | other | other | other | other | dairy_milk | other | other
+Obbattu holige,"Maida flour, turmeric, coconut, chickpeas, jaggery, ghee, cardamom",vegetarian,180,60,sweet,main course,maida flour | turmeric | coconut | chickpeas | jaggery | ghee | cardamom,other | other | other | other | other | other | other
+Palathalikalu,"Rice flour, milk",vegetarian,10,25,sweet,dessert,rice flour | dairy milk,other | dairy_milk
+Poornalu,"Chana dal, jaggery",vegetarian,240,60,sweet,dessert,chana dal | jaggery,other | other
+Pongal,"Rice, jaggery, cashews, ghee",vegetarian,5,20,sweet,dessert,rice | jaggery | cashews | ghee,other | other | other | other
+Pootharekulu,"Rice flour, powdered sugar, ghee",vegetarian,10,60,sweet,dessert,rice flour | powdered sugar | ghee,other | other | other
+Qubani ka meetha,"Apricots, sugar syrup",vegetarian,10,20,sweet,dessert,apricots | sugar syrup,other | other
+Sheer korma,"Vermicelli pudding, milk",vegetarian,10,20,sweet,dessert,vermicelli pudding | dairy milk,other | dairy_milk
+Unni Appam,"Rice flour, banana, jaggery, coconut",vegetarian,10,20,sweet,dessert,rice flour | banana | jaggery | coconut,other | other | other | other
+Kajjikaya,"Rice flour, jaggery, coconut",vegetarian,40,15,sweet,dessert,rice flour | jaggery | coconut,other | other | other
+Anarsa,"Rice flour, jaggery, khus-khus seeds",vegetarian,10,50,sweet,dessert,rice flour | jaggery | khus-khus seeds,other | other | other
+Basundi,"Sugar, milk, nuts",vegetarian,10,35,sweet,dessert,sugar | dairy milk | nuts,other | dairy_milk | other
+Dhondas,"Cucumber, rava",vegetarian,10,50,sweet,dessert,cucumber | rava,other | other
+Doodhpak,"Milk, rice, sugar, dry fruits",vegetarian,10,60,sweet,dessert,dairy milk | rice | sugar | dry fruits,dairy_milk | other | other | other
+Mahim halwa,"Semolina, sugar",vegetarian,10,25,sweet,dessert,semolina | sugar,other | other
+Modak,"Rice flour, coconut, jaggery ",vegetarian,10,15,sweet,dessert,rice flour | coconut | jaggery,other | other | other
+Shankarpali,"Sugar, ghee, maida flour, semolina",vegetarian,10,35,sweet,dessert,sugar | ghee | maida flour | semolina,other | other | other | other
+Shrikhand,"Curd, sugar, saffron, cardamom",vegetarian,10,720,sweet,dessert,curd | sugar | saffron | cardamom,other | other | other | other
+Sutar feni,"Maida, sugar, ghee",vegetarian,15,55,sweet,dessert,maida | sugar | ghee,other | other | other
+Maach Jhol,"Fish, potol, tomato, chillies, ginger, garlic",non vegetarian,10,40,spicy,main course,fish | potol | tomato | chillies | ginger | garlic,other | other | other | other | other | other
+Pork Bharta,"Boiled pork, onions, chillies, ginger and garlic",non vegetarian,-1,-1,spicy,main course,boiled pork | onions | chillies | ginger and garlic,other | other | other | other
+Chak Hao Kheer,"Rice, milk, sugar, cardamom",vegetarian,240,45,sweet,dessert,rice | dairy milk | sugar | cardamom,other | dairy_milk | other | other
+Galho,"Rice, axone, salt, water, chillies, pork",non vegetarian,5,15,spicy,main course,rice | axone | salt | water | chillies | pork,other | other | other | other | other | other
+Aloo gobi,"Cauliflower, potato, garam masala, turmeric, curry leaves",vegetarian,10,20,spicy,main course,cauliflower | potato | garam masala | turmeric | curry leaves,other | other | other | other | other
+Aloo tikki,"Rice flour, potato, bread crumbs, garam masala, salt",vegetarian,5,20,spicy,main course,rice flour | potato | bread crumbs | garam masala | salt,other | other | other | other | other
+Aloo matar,"Potato, peas, chillies, ginger, garam masala, garlic",vegetarian,5,40,spicy,main course,potato | peas | chillies | ginger | garam masala | garlic,other | other | other | other | other | other
+Aloo methi,"Potato, fenugreek leaves, chillies, salt, oil",vegetarian,10,40,bitter,main course,potato | fenugreek leaves | chillies | salt | oil,other | other | other | other | other
+Aloo shimla mirch,"Potato, shimla mirch, garam masala, amchur powder, salt",vegetarian,10,40,spicy,main course,potato | shimla mirch | garam masala | amchur powder | salt,other | other | other | other | other
+Bhatura,"Chole, rava, yogurt, plain flour, baking soda",vegetarian,20,20,spicy,main course,chole | rava | yogurt | plain flour | baking soda,other | other | other | other | other
+Bhindi masala,"Ladies finger, garam masala, kasuri methi, tomatoes, chili powder",vegetarian,20,30,spicy,main course,ladies finger | garam masala | kasuri methi | tomatoes | chili powder,other | other | other | other | other
+Biryani,"Chicken thighs, basmati rice, star anise, sweet, green chillies",non vegetarian,30,120,spicy,main course,chicken thighs | basmati rice | star anise | sweet | green chillies,other | other | other | other | other
+Butter chicken,"Chicken, greek yogurt, cream, garam masala powder, cashew nuts, butter",non vegetarian,10,35,spicy,main course,chicken | greek yogurt | cream | garam masala powder | cashew nuts | butter,other | other | other | other | other | other
+Chana masala,"Chickpeas, tomato paste, garam masala, ginger, red onion, avocado oil",vegetarian,20,30,spicy,main course,chickpeas | tomato paste | garam masala | ginger | red onion | avocado oil,other | other | other | other | other | other
+Chapati,"Whole wheat flour, olive oil, hot water, all purpose flour",vegetarian,10,10,-1,main course,whole wheat flour | olive oil | hot water | all purpose flour,other | other | other | other
+Chicken razala,"Chicken, dahi, sesame seeds, garam masala powder, cashew nuts, saffron",non vegetarian,10,35,spicy,main course,chicken | dahi | sesame seeds | garam masala powder | cashew nuts | saffron,other | other | other | other | other | other
+Chicken Tikka masala,"Naan bread, tomato sauce, skinless chicken breasts, heavy cream, garam masala",non vegetarian,10,50,spicy,main course,naan bread | tomato sauce | skinless chicken breasts | heavy cream | garam masala,other | other | other | other | other
+Chicken Tikka,"Chicken, whole wheat bread, rice flour, garam masala powder, whole egg",non vegetarian,120,45,spicy,starter,chicken | whole wheat bread | rice flour | garam masala powder | whole egg,other | other | other | other | other
+Chole bhature,"Chole, bhatura, garam masala, bay leaf, cinnamon stick",vegetarian,20,30,spicy,main course,chole | bhatura | garam masala | bay leaf | cinnamon stick,other | other | other | other | other
+Daal baati churma,"Moong dal, masoor dal, chana dal, wheat flour, almond",vegetarian,10,90,spicy,main course,moong dal | masoor dal | chana dal | wheat flour | almond,other | other | other | other | other
+Daal puri,"Moong dal, garam masala powder, garlic, green chilli, all purpose flour",vegetarian,30,30,spicy,main course,moong dal | garam masala powder | garlic | green chilli | all purpose flour,other | other | other | other | other
+Dal makhani ,"Red kidney beans, urad dal, cream, garam masala, chili powder",vegetarian,10,60,sweet,main course,red kidney beans | urad dal | cream | garam masala | chili powder,other | other | other | other | other
+Dal tadka,"Pigeon peas, garam masala, ginger, red onion, kasuri methi",vegetarian,10,30,spicy,main course,pigeon peas | garam masala | ginger | red onion | kasuri methi,other | other | other | other | other
+Dum aloo,"Baby potatoes, garam masala, cashew nuts, kasuri methi, tomatoes",vegetarian,20,50,spicy,main course,baby potatoes | garam masala | cashew nuts | kasuri methi | tomatoes,other | other | other | other | other
+Poha,"Beaten rice flakes, potato, curry leaves, green chilies, lemon juice",vegetarian,20,30,spicy,snack,beaten rice flakes | potato | curry leaves | green chilies | lemon juice,other | other | other | other | other
+Fara,"Chana dal, whole wheat flour, arhar dal, white urad dal, garam masala powder",vegetarian,10,60,spicy,snack,chana dal | whole wheat flour | arhar dal | white urad dal | garam masala powder,other | other | other | other | other
+Kachori,"Moong dal, rava, garam masala, dough, fennel seeds",vegetarian,30,60,spicy,snack,moong dal | rava | garam masala | dough | fennel seeds,other | other | other | other | other
+Kadai paneer,"Cottage cheese, bell peppers, gravy, garam masala, cashew nuts",vegetarian,20,30,spicy,main course,cottage cheese | bell peppers | gravy | garam masala | cashew nuts,other | other | other | other | other
+Kadhi pakoda,"Besan, garam masala powder, gram flour, ginger, curry leaves",vegetarian,10,60,spicy,main course,besan | garam masala powder | gram flour | ginger | curry leaves,other | other | other | other | other
+Karela bharta,"Bitter gourd, fennel, garam masala powder, chili powder, amchur powder",vegetarian,20,50,bitter,main course,bitter gourd | fennel | garam masala powder | chili powder | amchur powder,other | other | other | other | other
+Khichdi,"Moong dal, green peas, ginger, tomato, green chili",vegetarian,40,20,spicy,main course,moong dal | green peas | ginger | tomato | green chili,other | other | other | other | other
+Kofta,"Paneer, potato, cream, corn flour, garam masala",vegetarian,20,40,spicy,main course,paneer | potato | cream | corn flour | garam masala,other | other | other | other | other
+Kulfi falooda,"Rose syrup, falooda sev, mixed nuts, saffron, sugar",vegetarian,45,25,sweet,dessert,rose syrup | falooda sev | mixed nuts | saffron | sugar,other | other | other | other | other
+Lauki ke kofte,"Bottle gourd, garam masala powder, gram flour, ginger, chillies",vegetarian,20,40,spicy,main course,bottle gourd | garam masala powder | gram flour | ginger | chillies,other | other | other | other | other
+Lauki ki subji,"Bottle gourd, coconut oil, garam masala, ginger, green chillies",vegetarian,10,20,spicy,main course,bottle gourd | coconut oil | garam masala | ginger | green chillies,other | other | other | other | other
+Litti chokha,"Wheat flour, roasted gram flour, tomato, nigella seeds, chilli",vegetarian,45,60,spicy,main course,wheat flour | roasted gram flour | tomato | nigella seeds | chilli,other | other | other | other | other
+Makki di roti sarson da saag,"Palak, makki atta, mustard green, garam masala, ginger",vegetarian,25,30,spicy,main course,palak | makki atta | mustard green | garam masala | ginger,other | other | other | other | other
+Misi roti,"Whole wheat flour, chickpea flour, green chilies",vegetarian,30,30,spicy,main course,whole wheat flour | chickpea flour | green chilies,other | other | other
+Mushroom do pyaza,"Mushroom, malai, garam masala, ginger, capsicum",vegetarian,10,30,spicy,main course,mushroom | malai | garam masala | ginger | capsicum,other | other | other | other | other
+Mushroom matar,"Canned coconut milk, frozen green peas, wild mushrooms, garam masala, tomatoes",vegetarian,10,30,spicy,main course,canned coconut milk | frozen green peas | wild mushrooms | garam masala | tomatoes,plant_milk:coconut | other | other | other | other
+Naan,"Whole wheat flour, honey, butter, garlic",vegetarian,60,30,-1,main course,whole wheat flour | honey | butter | garlic,other | other | other | other
+Navrattan korma,"Green beans, potatoes, khus khus, low fat, garam masala powder",vegetarian,25,40,spicy,main course,green beans | potatoes | khus khus | low fat | garam masala powder,other | other | other | other | other
+Palak paneer,"Cottage cheese, palak, cream, garam masala, butter",vegetarian,20,40,spicy,main course,cottage cheese | palak | cream | garam masala | butter,other | other | other | other | other
+Paneer butter masala,"Paneer, whipping cream, garam masala, cashew nuts, butter",vegetarian,20,40,spicy,main course,paneer | whipping cream | garam masala | cashew nuts | butter,other | other | other | other | other
+Paneer tikka masala,"Paneer, greek yogurt, tandoori masala, cream, bell pepper",vegetarian,20,40,spicy,main course,paneer | greek yogurt | tandoori masala | cream | bell pepper,other | other | other | other | other
+Pani puri,"Kala chana, mashed potato, boondi, sev, lemon",vegetarian,15,2,spicy,snack,kala chana | mashed potato | boondi | sev | lemon,other | other | other | other | other
+Panjeeri,"Whole wheat flour, musk melon seeds, poppy seeds, edible gum, semolina",vegetarian,10,25,sweet,dessert,whole wheat flour | musk melon seeds | poppy seeds | edible gum | semolina,other | other | other | other | other
+Papad,"Urad dal, sev, lemon juice, chopped tomatoes",vegetarian,5,5,spicy,snack,urad dal | sev | lemon juice | chopped tomatoes,other | other | other | other
+Paratha,"Wheat flour, butter, potato, coriander",vegetarian,15,45,spicy,main course,wheat flour | butter | potato | coriander,other | other | other | other
+Pattor,"Arbi ke patte, sesame seeds, gur, bengal gram flour, imli",vegetarian,10,30,spicy,main course,arbi ke patte | sesame seeds | gur | bengal gram flour | imli,other | other | other | other | other
+Pindi chana,"Fennel, tea bags, tomato, kasuri methi, cinnamon",vegetarian,500,120,spicy,main course,fennel | tea bags | tomato | kasuri methi | cinnamon,other | other | other | other | other
+Rajma chaval,"Red kidney beans, garam masala powder, ginger, tomato, mustard oil",vegetarian,15,90,spicy,main course,red kidney beans | garam masala powder | ginger | tomato | mustard oil,other | other | other | other | other
+Rongi,"Garam masala powder, tomato, kasuri methi, cinnamon, mustard oil",vegetarian,10,30,-1,main course,garam masala powder | tomato | kasuri methi | cinnamon | mustard oil,other | other | other | other | other
+Samosa,"Potatoes, green peas, garam masala, ginger, dough",vegetarian,30,30,spicy,snack,potatoes | green peas | garam masala | ginger | dough,other | other | other | other | other
+Sattu ki roti,"Sattu, atta, dough, filling, mustard oil",vegetarian,10,20,spicy,main course,sattu | atta | dough | filling | mustard oil,other | other | other | other | other
+Shahi paneer,"Cottage cheese, malai, garam masala, ginger, tomato",vegetarian,20,40,spicy,main course,cottage cheese | malai | garam masala | ginger | tomato,other | other | other | other | other
+Shahi tukra,"Rose water, milk, white bread slices, saffron, almonds",vegetarian,10,30,sweet,dessert,rose water | dairy milk | white bread slices | saffron | almonds,other | dairy_milk | other | other | other
+Vegetable jalfrezi,"Baby corn, french beans, garam masala, ginger, carrot",vegetarian,10,30,spicy,main course,baby corn | french beans | garam masala | ginger | carrot,other | other | other | other | other
+Tandoori Chicken,"Greek yogurt, garam masala, kasuri methi, marinade, mustard oil",non vegetarian,240,30,spicy,main course,greek yogurt | garam masala | kasuri methi | marinade | mustard oil,other | other | other | other | other
+Tandoori Fish Tikka,"Chickpea flour, biryani masala powder, yogurt, fish fillets, green bell pepper",non vegetarian,240,30,spicy,starter,chickpea flour | biryani masala powder | yogurt | fish fillets | green bell pepper,other | other | other | other | other
+Attu,"Whole wheat flour, arhar dal, ginger, kala jeera, green chilli",vegetarian,150,25,spicy,snack,whole wheat flour | arhar dal | ginger | kala jeera | green chilli,other | other | other | other | other
+Avial,"Raw banana, elephant foot yam, long beans, tindora, urad dal",vegetarian,30,45,spicy,main course,raw banana | elephant foot yam | long beans | tindora | urad dal,other | other | other | other | other
+Bisi bele bath,"Split pigeon peas, chana dal, urad dal, green peas, french beans",vegetarian,30,45,spicy,main course,split pigeon peas | chana dal | urad dal | green peas | french beans,other | other | other | other | other
+Currivepillai sadam ,"Chana dal, urad dal, fresh coconut, sesame seeds, curry leaves",vegetarian,10,20,spicy,main course,chana dal | urad dal | fresh coconut | sesame seeds | curry leaves,other | other | other | other | other
+Dosa,"Chana dal, urad dal, whole urad dal, blend rice, rock salt",vegetarian,360,90,spicy,snack,chana dal | urad dal | whole urad dal | blend rice | rock salt,other | other | other | other | other
+Idiappam,"Rice flour, hot water, grated coconut",vegetarian,120,30,spicy,snack,rice flour | hot water | grated coconut,other | other | other
+Idli,"Split urad dal, urad dal, idli rice, thick poha, rock salt",vegetarian,360,90,spicy,snack,split urad dal | urad dal | idli rice | thick poha | rock salt,other | other | other | other | other
+Kanji,"Carrot, yellow mustard, red chilli, black salt",vegetarian,10,45,-1,snack,carrot | yellow mustard | red chilli | black salt,other | other | other | other
+Kaara kozhambu,"Sesame oil, drumstick, tamarind paste, sambar powder, tomato",vegetarian,-1,-1,spicy,main course,sesame oil | drumstick | tamarind paste | sambar powder | tomato,other | other | other | other | other
+Keerai kootu,"Moong dal, chana dal, spinach, urad dal, coconut oil",vegetarian,20,30,spicy,main course,moong dal | chana dal | spinach | urad dal | coconut oil,other | other | other | other | other
+Keerai masiyal,"Urad dal, curry leaves, sugar, mustard seeds, spinach",vegetarian,-1,-1,spicy,main course,urad dal | curry leaves | sugar | mustard seeds | spinach,other | other | other | other | other
+Keerai sadam,"Greens, tomato, mustard seeds, fenugreek seeds",vegetarian,10,20,spicy,main course,greens | tomato | mustard seeds | fenugreek seeds,other | other | other | other
+Keerai poriyal,"Amaranth leaves, split urad dal, mustard seeds, grated coconut, red chili",vegetarian,20,30,spicy,main course,amaranth leaves | split urad dal | mustard seeds | grated coconut | red chili,other | other | other | other | other
+Beef Fry,"Beef, coconut, garam masala, curry leaves, green chilies, chili powder",non vegetarian,10,60,spicy,main course,beef | coconut | garam masala | curry leaves | green chilies | chili powder,other | other | other | other | other | other
+Kootu,"Chana dal, urad dal, potato, beans, peas",vegetarian,10,15,spicy,main course,chana dal | urad dal | potato | beans | peas,other | other | other | other | other
+Kos kootu,"Moong dal, chana dal, cabbage, tamarind, curry leaves",vegetarian,10,20,spicy,main course,moong dal | chana dal | cabbage | tamarind | curry leaves,other | other | other | other | other
+Koshambri,"Moong dal, cucumber, curry leaves, green chili, lemon juice",vegetarian,10,20,spicy,main course,moong dal | cucumber | curry leaves | green chili | lemon juice,other | other | other | other | other
+Kothamali sadam,"Chana dal, urad dal, gooseberry, raw rice, curry leaves",vegetarian,10,20,spicy,main course,chana dal | urad dal | gooseberry | raw rice | curry leaves,other | other | other | other | other
+Kuzhakkattai,"Sesame oil, raw rice, jaggery, grated coconut",vegetarian,10,90,spicy,main course,sesame oil | raw rice | jaggery | grated coconut,other | other | other | other
+Kuzhambu,"Pearl onions, urad dal, drumsticks, tomato, curry leaves",vegetarian,5,30,spicy,main course,pearl onions | urad dal | drumsticks | tomato | curry leaves,other | other | other | other | other
+Masala Dosa,"Chana dal, urad dal, potatoes, idli rice, thick poha",vegetarian,360,90,spicy,snack,chana dal | urad dal | potatoes | idli rice | thick poha,other | other | other | other | other
+Pachadi,"Coconut oil, cucumber, curd, curry leaves, mustard seeds",vegetarian,10,25,-1,main course,coconut oil | cucumber | curd | curry leaves | mustard seeds,other | other | other | other | other
+Paniyaram,"Yogurt, ginger, curry leaves, baking soda, green chilli",vegetarian,10,20,-1,main course,yogurt | ginger | curry leaves | baking soda | green chilli,other | other | other | other | other
+Papadum,"Lentils, black pepper, vegetable oil",vegetarian,5,5,spicy,snack,lentils | black pepper | vegetable oil,other | other | other
+Paravannam,"Raw rice,  jaggery, milk",vegetarian,-1,-1,spicy,main course,raw rice | jaggery | dairy milk,other | other | dairy_milk
+Payasam,"Rice, cashew nuts, milk, raisins, sugar",vegetarian,15,30,sweet,dessert,rice | cashew nuts | dairy milk | raisins | sugar,other | other | dairy_milk | other | other
+Paruppu sadam,"Arhar dal, sambar powder, tomato, curry leaves, fennel seeds",vegetarian,10,20,-1,main course,arhar dal | sambar powder | tomato | curry leaves | fennel seeds,other | other | other | other | other
+Pesarattu,"Green moong beans, rice flour",vegetarian,120,20,spicy,snack,green moong beans | rice flour,other | other
+Poriyal,"Chana dal, urad dal, beans, coconut, mustard",vegetarian,-1,-1,spicy,main course,chana dal | urad dal | beans | coconut | mustard,other | other | other | other | other
+Puli sadam,"Urad dal, lemon, tamarind, cooked rice, curry leaves",vegetarian,10,20,-1,main course,urad dal | lemon | tamarind | cooked rice | curry leaves,other | other | other | other | other
+Rasam,"Tomato, curry leaves, garlic, mustard seeds, hot water",vegetarian,10,35,spicy,main course,tomato | curry leaves | garlic | mustard seeds | hot water,other | other | other | other | other
+Puttu,"Brown rice flour, sugar, grated coconut",vegetarian,495,40,-1,main course,brown rice flour | sugar | grated coconut,other | other | other
+Sambar,"Pigeon peas, eggplant, drumsticks, sambar powder, tamarind",vegetarian,20,45,spicy,main course,pigeon peas | eggplant | drumsticks | sambar powder | tamarind,other | other | other | other | other
+Sandige,"Thin rice flakes, black sesame seeds, curry leaves",vegetarian,120,60,-1,main course,thin rice flakes | black sesame seeds | curry leaves,other | other | other
+Sevai,"Sevai, parboiled rice, steamer",vegetarian,120,30,-1,main course,sevai | parboiled rice | steamer,other | other | other
+Thayir sadam,"Urad dal, curd, sesame oil, ginger, curry leaves, mustard seeds",vegetarian,10,20,-1,main course,urad dal | curd | sesame oil | ginger | curry leaves | mustard seeds,other | other | other | other | other | other
+Theeyal,"Coconut, whole red beans, masala, sesame oil, tamarind",vegetarian,15,20,-1,main course,coconut | whole red beans | masala | sesame oil | tamarind,other | other | other | other | other
+Uttapam,"Chana dal, urad dal, thick poha, tomato, butter",vegetarian,10,20,spicy,snack,chana dal | urad dal | thick poha | tomato | butter,other | other | other | other | other
+Vada,"Urad dal, ginger, curry leaves, green chilies, black pepper",vegetarian,15,20,spicy,snack,urad dal | ginger | curry leaves | green chilies | black pepper,other | other | other | other | other
+Chicken Varuval,"Meat curry powder, chicken chunks, ginger, tomato, cinnamon",non vegetarian,10,35,spicy,main course,meat curry powder | chicken chunks | ginger | tomato | cinnamon,other | other | other | other | other
+Upma,"Chana dal, urad dal, ginger, curry leaves, sugar",vegetarian,10,20,spicy,snack,chana dal | urad dal | ginger | curry leaves | sugar,other | other | other | other | other
+Amti,"Kala masala, arhar dal, curry leaves, mustard seeds, hot water",vegetarian,10,45,spicy,main course,kala masala | arhar dal | curry leaves | mustard seeds | hot water,other | other | other | other | other
+Zunka,"Gram flour, mustard, garlic, turmeric, red chilli",vegetarian,10,25,spicy,main course,gram flour | mustard | garlic | turmeric | red chilli,other | other | other | other | other
+Kolim Jawla,"Baingan, fish, coconut oil, fresh coconut, ginger",non vegetarian,-1,-1,spicy,main course,baingan | fish | coconut oil | fresh coconut | ginger,other | other | other | other | other
+Saath,"Urad dal, potatoes, wheat flour, sooji",vegetarian,20,40,spicy,main course,urad dal | potatoes | wheat flour | sooji,other | other | other | other
+Bajri no rotlo,"Wheat flour, pearl millet flour, hot water",vegetarian,10,10,spicy,main course,wheat flour | pearl millet flour | hot water,other | other | other
+Coconut vadi,"Condensed milk, mawa, desiccated coconut, almonds, cashews",vegetarian,20,30,sweet,dessert,condensed dairy dairy milk | mawa | desiccated coconut | almonds | cashews,dairy_milk | other | other | other | other
+Bhakri,"Jowar flour, sesame seeds",vegetarian,20,25,-1,main course,jowar flour | sesame seeds,other | other
+Bombil fry,"Bombay duck, malvani masala, rice flour, bombay rava, green chilies",non vegetarian,-1,-1,spicy,main course,bombay duck | malvani masala | rice flour | bombay rava | green chilies,other | other | other | other | other
+Chakali,"Rice flour, sesame, plain flour, turmeric, red chilli",vegetarian,10,40,spicy,snack,rice flour | sesame | plain flour | turmeric | red chilli,other | other | other | other | other
+Chevdo,"Citric acid, fry, raisins, sugar, chana daal",vegetarian,20,30,spicy,snack,citric acid | fry | raisins | sugar | chana daal,other | other | other | other | other
+Chorafali,"Urad dal, bengal gram flour, dried mango, baking soda, black salt",vegetarian,5,15,spicy,snack,urad dal | bengal gram flour | dried mango | baking soda | black salt,other | other | other | other | other
+Copra paak,"Condensed milk, nestle cream, coconut ice, red food coloring, desiccated coconut",vegetarian,20,30,-1,main course,condensed dairy dairy milk | nestle cream | coconut ice | red food coloring | desiccated coconut,dairy_milk | other | other | other | other
+Daal Dhokli,"Whole wheat flour, dal, kokum, gur, bengal gram flour",vegetarian,20,30,spicy,main course,whole wheat flour | dal | kokum | gur | bengal gram flour,other | other | other | other | other
+Kutchi dabeli,"Pav, aloo, peanut, pomegranate, star anise",vegetarian,30,10,spicy,snack,pav | aloo | peanut | pomegranate | star anise,other | other | other | other | other
+Dahi vada,"Urad dal, bhuna chana, garam masala, dates, tamarind",vegetarian,30,30,-1,snack,urad dal | bhuna chana | garam masala | dates | tamarind,other | other | other | other | other
+Dalithoy,"Arhar dal, coconut oil, curry leaves, mustard seeds, red chilli",vegetarian,5,20,-1,main course,arhar dal | coconut oil | curry leaves | mustard seeds | red chilli,other | other | other | other | other
+Dhokla,"Rava, coconut, gram flour, mustard, sesame",vegetarian,10,20,spicy,snack,rava | coconut | gram flour | mustard | sesame,other | other | other | other | other
+Dudhi halwa,"Bottle gourd, green, raisins, sugar, clarified butter",vegetarian,15,30,sweet,dessert,bottle gourd | green | raisins | sugar | clarified butter,other | other | other | other | other
+Gatta curry,"Yogurt, besan, sauce, garam masala powder, gram flour",vegetarian,10,20,spicy,main course,yogurt | besan | sauce | garam masala powder | gram flour,other | other | other | other | other
+Gud papdi,"Wheat flour, jaggery, clarified butter, sliced almonds",vegetarian,10,20,sweet,dessert,wheat flour | jaggery | clarified butter | sliced almonds,other | other | other | other
+Ghooghra,"Dry fruits, semolina, all purpose flour",vegetarian,-1,-1,spicy,snack,dry fruits | semolina | all purpose flour,other | other | other
+Handwo,"Bottle gourd, chana dal, cabbage, urad dal, toor dal",vegetarian,20,30,spicy,snack,bottle gourd | chana dal | cabbage | urad dal | toor dal,other | other | other | other | other
+Halvasan,"Whole wheat rava, chia seed, lemon, edible gum, litre milk",vegetarian,-1,-1,sweet,dessert,whole wheat rava | chia seed | lemon | edible gum | litre dairy milk,other | other | other | other | dairy_milk
+Jeera Aloo,"Green chilies, lemon juice, chili powder, boiled potatoes",vegetarian,10,30,spicy,main course,green chilies | lemon juice | chili powder | boiled potatoes,other | other | other | other
+Kansar,"Wheat flour, cashews, rapeseed oil",vegetarian,10,40,-1,main course,wheat flour | cashews | rapeseed oil,other | other | other
+Keri no ras,"Mango, sugar",vegetarian,10,10,sour,main course,mango | sugar,other | other
+Khakhra,"Whole wheat flour, low fat, bengal gram flour",vegetarian,20,40,spicy,snack,whole wheat flour | low fat | bengal gram flour,other | other | other
+Khandvi,"Green chili paste, white sesame seeds, gram flour, curry leaves, green chili",vegetarian,20,45,spicy,snack,green chili paste | white sesame seeds | gram flour | curry leaves | green chili,other | other | other | other | other
+Kombdi vade,"Rice flour, urad dal, wheat flour, gram flour, turmeric",vegetarian,10,25,spicy,snack,rice flour | urad dal | wheat flour | gram flour | turmeric,other | other | other | other | other
+Laapsi,"Cinnamon, jaggery, clarified butter, dry roasted",vegetarian,10,40,spicy,main course,cinnamon | jaggery | clarified butter | dry roasted,other | other | other | other
+Koshimbir,"Cucumber, carrot, tomatoes, cilantro",vegetarian,10,10,spicy,main course,cucumber | carrot | tomatoes | cilantro,other | other | other | other
+Methi na Gota,"Rava, gram flour, lemon juice, turmeric, fenugreek leaves",vegetarian,15,30,bitter,main course,rava | gram flour | lemon juice | turmeric | fenugreek leaves,other | other | other | other | other
+Mohanthal,"Rose water, pistachio, badam, bengal gram flour, saffron",vegetarian,5,45,sweet,dessert,rose water | pistachio | badam | bengal gram flour | saffron,other | other | other | other | other
+Muthiya,"Bottle gourd, whole wheat flour, rava, sesame seeds, bengal gram flour",vegetarian,15,30,bitter,snack,bottle gourd | whole wheat flour | rava | sesame seeds | bengal gram flour,other | other | other | other | other
+Patra,"Arbi ke patte, sesame seeds, gur, bengal gram flour, imli",vegetarian,10,40,spicy,snack,arbi ke patte | sesame seeds | gur | bengal gram flour | imli,other | other | other | other | other
+Pav Bhaji,"Pav bhaji masala, gobi, potatoes, green peas, dinner rolls",vegetarian,20,40,spicy,main course,pav bhaji masala | gobi | potatoes | green peas | dinner rolls,other | other | other | other | other
+Puri Bhaji,"Aloo, urad dal, mustard, ginger, curry leaves",vegetarian,10,30,spicy,main course,aloo | urad dal | mustard | ginger | curry leaves,other | other | other | other | other
+Sabudana Khichadi,"Raw peanuts, sabudana, lemon, avocado oil, curry leaves, green chili",vegetarian,70,30,spicy,snack,raw peanuts | sabudana | lemon | avocado oil | curry leaves | green chili,other | other | other | other | other | other
+Sev khamani,"Khaman, pomegranate, sev, powdered sugar, garlic",vegetarian,20,30,spicy,main course,khaman | pomegranate | sev | powdered sugar | garlic,other | other | other | other | other
+Sev tameta,"Sev, ginger, tomato, sugar",vegetarian,20,30,spicy,main course,sev | ginger | tomato | sugar,other | other | other | other
+Namakpara,"Wheat flour, baking soda, all purpose flour, black pepper, sunflower oil",vegetarian,10,35,spicy,snack,wheat flour | baking soda | all purpose flour | black pepper | sunflower oil,other | other | other | other | other
+Sukhdi,"Whole wheat flour, gur, clarified butter",vegetarian,10,20,sweet,dessert,whole wheat flour | gur | clarified butter,other | other | other
+Surnoli,"Rice flakes, yogurt, raw rice, jaggery, grated coconut",vegetarian,60,10,spicy,snack,rice flakes | yogurt | raw rice | jaggery | grated coconut,other | other | other | other | other
+Thalipeeth,"Whole wheat flour, rice flour, pearl millet flour, sorghum flour, sesame seeds",vegetarian,25,30,spicy,main course,whole wheat flour | rice flour | pearl millet flour | sorghum flour | sesame seeds,other | other | other | other | other
+Undhiyu,"Sweet potato, surti papdi, baby potatoes, valor papdi, green peas",vegetarian,25,60,spicy,main course,sweet potato | surti papdi | baby potatoes | valor papdi | green peas,other | other | other | other | other
+Veg Kolhapuri,"Gobi, potato, beans, khus khus, coconut",vegetarian,20,30,spicy,main course,gobi | potato | beans | khus khus | coconut,other | other | other | other | other
+Vindaloo,"Chicken, coconut oil, wine vinegar, ginger, green, cinnamon",non vegetarian,10,40,spicy,main course,chicken | coconut oil | wine vinegar | ginger | green | cinnamon,other | other | other | other | other | other
+Lilva Kachori,"Green garlic chutney, fresh green peas, ginger, lemon juice, plain flour",vegetarian,30,6,spicy,snack,green garlic chutney | fresh green peas | ginger | lemon juice | plain flour,other | other | other | other | other
+Mag Dhokli,"Moong beans, jaggery, red chillies, oil, salt",vegetarian,-1,-1,spicy,snack,moong beans | jaggery | red chillies | oil | salt,other | other | other | other | other
+Khichu,"Rice flour, sesame seeds, baking soda, peanut oil",vegetarian,5,10,spicy,snack,rice flour | sesame seeds | baking soda | peanut oil,other | other | other | other
+Thepla,"Chickpea flour, methi leaves, jowar flour, wheat flour",vegetarian,15,30,spicy,snack,chickpea flour | methi leaves | jowar flour | wheat flour,other | other | other | other
+Farsi Puri,"Semolina, clarified butter, oil, white flour, black pepper",vegetarian,-1,-1,-1,snack,semolina | clarified butter | oil | white flour | black pepper,other | other | other | other | other
+Khaman,"Yogurt, fresh coconut, sesame seeds, semolina, gram flour",vegetarian,10,20,spicy,snack,yogurt | fresh coconut | sesame seeds | semolina | gram flour,other | other | other | other | other
+Turiya Patra Vatana sabji,"Ridge gourd, baking soda, sugar, grated coconut, peas",vegetarian,35,40,spicy,main course,ridge gourd | baking soda | sugar | grated coconut | peas,other | other | other | other | other
+Churma Ladoo,"Whole wheat flour, khus khus, sesame seeds, dry coconut, gur",vegetarian,12,40,sweet,dessert,whole wheat flour | khus khus | sesame seeds | dry coconut | gur,other | other | other | other | other
+Cheera Doi,"Rice, mango, curd",vegetarian,-1,-1,sweet,dessert,rice | mango | curd,other | other | other
+Gheela Pitha,"Sticky rice, rice flour, jaggery, orange rind",vegetarian,10,30,sweet,dessert,sticky rice | rice flour | jaggery | orange rind,other | other | other | other
+Khar,"Raw papaya, panch phoran masala, nigella seeds, mustard oil, fennel seeds",vegetarian,10,20,-1,main course,raw papaya | panch phoran masala | nigella seeds | mustard oil | fennel seeds,other | other | other | other | other
+Kumol Sawul,"Rice, eggs, carrot, beetroot",non vegetarian,-1,-1,spicy,main course,rice | eggs | carrot | beetroot,other | other | other | other
+Luchi,"Maida, vegetable oil",vegetarian,20,30,-1,main course,maida | vegetable oil,other | other
+Alu Pitika,"Potatoes, mustard oil, fish, green chillies",non vegetarian,5,20,spicy,main course,potatoes | mustard oil | fish | green chillies,other | other | other | other
+Masor tenga,"Ridge gourd, fish, lemon, tomatoes, mustard oil",non vegetarian,15,25,spicy,main course,ridge gourd | fish | lemon | tomatoes | mustard oil,other | other | other | other | other
+Bengena Pitika,"Brinjal, onions, salt, sesame seeds, coriander",vegetarian,-1,-1,-1,main course,brinjal | onions | salt | sesame seeds | coriander,other | other | other | other | other
+Bilahi Maas,"Potatoes, garam masala, tomatoes, mustard oil, bay leaf",non vegetarian,10,20,-1,main course,potatoes | garam masala | tomatoes | mustard oil | bay leaf,other | other | other | other | other
+Black rice,"Forbidden black rice, chicken, olive oil, slivered almonds, garlic powder",non vegetarian,-1,-1,-1,main course,forbidden black rice | chicken | olive oil | slivered almonds | garlic powder,other | other | other | other | other
+Bora Sawul,"Biryani masala, mixed vegetables, yellow moong daal, whole red, mustard seeds",vegetarian,-1,-1,spicy,main course,biryani masala | mixed vegetables | yellow moong daal | whole red | mustard seeds,other | other | other | other | other
+Brown Rice,"Brown rice, soy sauce, olive oil",vegetarian,15,25,-1,main course,brown rice | soy sauce | olive oil,other | other | other
+Chingri malai curry,"Coconut milk, lobster, fresh green chilli, ginger, red onion",non vegetarian,10,40,spicy,main course,coconut milk | lobster | fresh green chilli | ginger | red onion,plant_milk:coconut | other | other | other | other
+Goja,"Baking soda, clarified butter, oil, all purpose flour",vegetarian,20,60,sweet,dessert,baking soda | clarified butter | oil | all purpose flour,other | other | other | other
+Hando Guri,"Jaggery, raisins",vegetarian,-1,-1,sweet,dessert,jaggery | raisins,other | other
+Haq Maas,"Lamb, garam masala powder, curd, turmeric, bay leaf",non vegetarian,20,40,spicy,main course,lamb | garam masala powder | curd | turmeric | bay leaf,other | other | other | other | other
+Chingri Bhape,"Coconut, prawns, curd, mustard seed, green chili",non vegetarian,15,30,-1,main course,coconut | prawns | curd | mustard seed | green chili,other | other | other | other | other
+Kabiraji,"Fish fillet, besan, lemon, mint, ginger",non vegetarian,-1,-1,spicy,main course,fish fillet | besan | lemon | mint | ginger,other | other | other | other | other
+Khorisa,"Fermented bamboo shoot, potato, ginger, green, mustard oil",vegetarian,-1,-1,spicy,main course,fermented bamboo shoot | potato | ginger | green | mustard oil,other | other | other | other | other
+Koldil Chicken,"Banana flower, chicken, green chili, mustard oil, lemon juice",non vegetarian,-1,-1,spicy,main course,banana flower | chicken | green chili | mustard oil | lemon juice,other | other | other | other | other
+Konir Dom,"Aloo, tomatoes, mustard oil, bay leaf, cinnamon stick",non vegetarian,-1,-1,spicy,main course,aloo | tomatoes | mustard oil | bay leaf | cinnamon stick,other | other | other | other | other
+Koldil Duck,"Rice flour, mutton, banana, gram flour, olive oil, baking powder",non vegetarian,-1,-1,spicy,main course,rice flour | mutton | banana | gram flour | olive oil | baking powder,other | other | other | other | other | other
+Masor Koni,"Fish roe, pumpkin flowers, mustard oil, turmeric, tomato",non vegetarian,-1,-1,spicy,main course,fish roe | pumpkin flowers | mustard oil | turmeric | tomato,other | other | other | other | other
+Mishti Chholar Dal,"Chana dal, fresh coconut, ginger, cinnamon, raisins",vegetarian,10,30,sweet,main course,chana dal | fresh coconut | ginger | cinnamon | raisins,other | other | other | other | other
+Pakhala,"Curd, cooked rice, curry leaves, dry chilli",vegetarian,-1,-1,-1,main course,curd | cooked rice | curry leaves | dry chilli,other | other | other | other
+Pani Pitha,"Tea leaves, white sesame seeds, dry coconut, soaked rice",vegetarian,10,20,-1,main course,tea leaves | white sesame seeds | dry coconut | soaked rice,other | other | other | other
+Payokh,"Basmati rice, rose water, sugar, clarified butter, cardamom pods",vegetarian,-1,-1,sweet,dessert,basmati rice | rose water | sugar | clarified butter | cardamom pods,other | other | other | other | other
+Prawn malai curry,"Coconut milk, prawns, garlic, turmeric, sugar",non vegetarian,15,50,spicy,main course,coconut milk | prawns | garlic | turmeric | sugar,plant_milk:coconut | other | other | other | other
+Red Rice,"Red pepper, red onion, butter, watercress, olive oil",vegetarian,-1,-1,-1,main course,red pepper | red onion | butter | watercress | olive oil,other | other | other | other | other
+Shukto,"Green beans, bitter gourd, ridge gourd, banana, brinjal",vegetarian,10,20,spicy,main course,green beans | bitter gourd | ridge gourd | banana | brinjal,other | other | other | other | other
+Til Pitha,"Glutinous rice, black sesame seeds, gur",vegetarian,5,30,sweet,dessert,glutinous rice | black sesame seeds | gur,other | other | other
+Bebinca,"Coconut milk, egg yolks, clarified butter, all purpose flour",vegetarian,20,60,sweet,dessert,coconut milk | egg yolks | clarified butter | all purpose flour,plant_milk:coconut | other | other | other
+Shufta,"Cottage cheese, dry dates, dried rose petals, pistachio, badam",vegetarian,-1,-1,sweet,dessert,cottage cheese | dry dates | dried rose petals | pistachio | badam,other | other | other | other | other
+Mawa Bati,"Milk powder, dry fruits, arrowroot powder, all purpose flour",vegetarian,20,45,sweet,dessert,dairy dairy milk powder | dry fruits | arrowroot powder | all purpose flour,dairy_milk | other | other | other
+Pinaca,"Brown rice, fennel seeds, grated coconut, black pepper, ginger powder",vegetarian,-1,-1,sweet,dessert,brown rice | fennel seeds | grated coconut | black pepper | ginger powder,other | other | other | other | other

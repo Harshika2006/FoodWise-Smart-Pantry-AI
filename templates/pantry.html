@@ -1,0 +1,51 @@
+{% extends "app_shell.html" %}
+{% block title %}My Pantry — FoodWise{% endblock %}
+{% block app_content %}
+<script>
+    setTimeout(function () {
+        document.querySelectorAll('.flash-message').forEach(function (msg) {
+            msg.style.transition = 'opacity 0.5s ease';
+            msg.style.opacity = '0';
+
+            setTimeout(function () {
+                msg.remove();
+            }, 500);
+        });
+    }, 3000);
+</script>
+<section class="page-heading">
+  <p class="eyebrow">KEEP EVERYTHING IN ONE PLACE</p><h1>My Pantry <span>♧</span></h1>
+  <p class="muted">Know what you have, and make every ingredient count.</p>
+</section>
+<section class="panel add-panel">
+  <div class="panel-heading"><div><h2>Add an item</h2><p>Expiry date is optional — add it whenever you know it.</p></div><span class="panel-sparkle">✿</span></div>
+  <form method="post" class="add-item-form">
+    <label>Product name<input type="text" name="name" placeholder="e.g. Tomatoes" required></label>
+    <label>Quantity<input type="text" name="quantity" placeholder="e.g. 4 pieces, 500 g" required></label>
+    <label>Expiry date <span class="optional">(optional)</span><input type="date" name="expiry_date"></label>
+    <button class="pill-button add-button" type="submit">+ Add item</button>
+  </form>
+</section>
+<div class="section-heading pantry-list-heading"><div><p class="eyebrow">YOUR CURRENT STOCK</p><h2>All pantry items <span class="count-bubble">{{ items|length }}</span></h2></div></div>
+{% if items %}
+<div class="panel inventory-panel">
+  <div class="inventory-header"><span>ITEM</span><span>QUANTITY</span><span>EXPIRY</span><span>STATUS</span><span>ACTIONS</span></div>
+  {% for item in items %}
+  <div class="inventory-row">
+    <div class="inventory-name"><span class="tiny-food">✿</span><strong>{{ item.name }}</strong></div>
+    <div class="inventory-quantity">{{ item.quantity }}</div>
+    <div class="inventory-date">{{ item.expiry_date or 'Not set' }}</div>
+    <div><span class="status-chip {% if item.expiry_date and item.expiry_date < today|string %}danger{% elif item.expiry_date and item.expiry_date <= (today.replace(day=today.day))|string %}neutral{% else %}fresh{% endif %}">{{ item.status }}</span></div>
+    <div class="row-actions">
+      <details class="edit-details"><summary>Edit</summary><form class="edit-form" method="post" action="{{ url_for('edit_item', item_id=item.id) }}"><label>Name<input name="name" value="{{ item.name }}" required></label><label>Quantity<input name="quantity" value="{{ item.quantity }}" required></label><label>Expiry<input type="date" name="expiry_date" value="{{ item.expiry_date or '' }}"></label><button class="pill-button small-pill" type="submit">Save</button></form></details>
+      <form method="post" action="{{ url_for('delete_item', item_id=item.id) }}">
+    <button class="delete-button" type="submit" aria-label="Delete {{ item.name }}">×</button>
+</form>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% else %}
+<div class="empty-state"><span>♧</span><h3>Your pantry is waiting to be filled</h3><p>Add your first item above. You can include a quantity and an expiry date if you have one.</p></div>
+{% endif %}
+{% endblock %}

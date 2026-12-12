@@ -1,0 +1,69 @@
+{% extends "app_shell.html" %}
+{% block title %}Scan Receipt — FoodWise{% endblock %}
+
+{% block app_content %}
+<section class="page-heading">
+  <p class="eyebrow">SMART PANTRY SCANNER</p>
+  <h1>Scan Receipt <span>✦</span></h1>
+  <p class="muted">Upload a grocery receipt and review the detected items.</p>
+</section>
+
+<section class="panel add-panel">
+  <div class="panel-heading">
+    <div>
+      <h2>Upload a receipt</h2>
+      <p>Choose a clear JPG, JPEG, or PNG image.</p>
+    </div>
+    <span class="panel-sparkle">✿</span>
+  </div>
+  <form method="post" enctype="multipart/form-data" class="add-item-form">
+    <label>Receipt image
+      <input type="file" name="image" accept=".jpg,.jpeg,.png" required>
+    </label>
+    <button class="pill-button add-button" type="submit">Scan receipt</button>
+  </form>
+</section>
+
+{% if error %}
+<div class="empty-state"><p>{{ error }}</p></div>
+{% endif %}
+
+{% if items %}
+<section class="panel inventory-panel">
+  <div class="panel-heading">
+    <div>
+      <h2>Review detected items</h2>
+      <p>Correct names and quantities before saving.</p>
+    </div>
+  </div>
+  <form method="post">
+    <input type="hidden" name="action" value="save">
+    {% for item in items %}
+    <div class="inventory-row">
+      <label>
+        <input type="checkbox" name="selected" value="{{ loop.index0 }}" checked>
+        Add
+      </label>
+      <label>Food name
+        <input type="text" name="item_name" value="{{ item.name }}" required>
+      </label>
+      <label>Quantity
+        <input type="text" name="item_quantity" value="{{ item.quantity }}"
+               placeholder="Enter or correct quantity" required>
+      </label>
+    </div>
+    {% endfor %}
+    <button class="pill-button add-button" type="submit">
+      Add selected items to pantry
+    </button>
+  </form>
+</section>
+{% endif %}
+
+{% if extracted_text %}
+<details class="panel">
+  <summary>View original OCR text</summary>
+  <pre style="white-space: pre-wrap">{{ extracted_text }}</pre>
+</details>
+{% endif %}
+{% endblock %}

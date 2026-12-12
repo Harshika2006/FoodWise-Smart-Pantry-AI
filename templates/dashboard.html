@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodWise - My Pantry</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <main class="main-content">
+
+        <div class="stats">
+            <div class="stat-card">
+                <h2>Total Items</h2>
+                <p>{{ total_items }}</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>Expired Items</h2>
+                <p>{{ expired_items }}</p>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>S.no</th>
+                    <th>Item name</th>
+                    <th>Expiration date</th>
+                    <th>Day</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for item in pantry_items %}
+                <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>{{ item.name }}</td>
+                    <td>{{ item.expiry }}</td>
+                    <td>{{ item.day }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+    </main>
+
+    <aside class="sidebar">
+        <h1>My Pantry</h1>
+
+        <img src="{{ url_for('static', filename='images/pantry.png') }}"
+             alt="Pantry jars">
+
+        <a href="{{ url_for('dashboard') }}">• items list</a>
+    </aside>
+
+</div>
+
+</body>
+</html>

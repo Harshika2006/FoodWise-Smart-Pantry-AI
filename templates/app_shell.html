@@ -1,0 +1,76 @@
+
+{% extends "base.html" %}
+
+{% block body_class %}app-page{% endblock %}
+
+{% block content %}
+<div class="app-layout">
+
+  <aside class="sidebar">
+
+    <a class="sidebar-brand" href="{{ url_for('home') }}">
+      <span class="sidebar-logo">FOODWISE</span>
+      <span class="sidebar-subtitle">Smart Pantry AI</span>
+    </a>
+
+    <div class="sidebar-caption">YOUR KITCHEN</div>
+
+    <nav class="side-nav">
+     <a class="nav-link {% if request.endpoint == 'home' %}active{% endif %}"
+   href="{{ url_for('home') }}">
+  <span>🏠</span> Home
+</a>
+
+<a class="nav-link {% if request.endpoint == 'pantry' %}active{% endif %}"
+   href="{{ url_for('pantry') }}">
+  <span>🥫</span> My Pantry
+</a>
+
+<a class="nav-link {% if request.endpoint == 'meals' %}active{% endif %}"
+   href="{{ url_for('meals') }}">
+  <span>🍽️</span> Meal Recommendations
+</a>
+
+<a class="nav-link {% if request.endpoint == 'scan_receipt' %}active{% endif %}"
+   href="{{ url_for('scan_receipt') }}">
+  <span>🧾</span> Scan Receipt
+</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="profile-dot">
+        {{ session.get('first_name', 'F')[:1]|upper }}
+      </div>
+
+      <div class="profile-info">
+        <strong>{{ session.get('first_name', 'FoodWise user') }}</strong>
+        <span>Pantry planner</span>
+      </div>
+
+      <a class="logout-link"
+         href="{{ url_for('logout') }}"
+         title="Log out"
+         aria-label="Log out">↗</a>
+    </div>
+
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div class="mobile-brand">
+        FOODWISE
+        <span>Smart Pantry AI</span>
+      </div>
+    </header>
+
+    {% block app_content %}{% endblock %}
+
+    <footer class="page-footer">
+    © {{ current_year }} Harshika | FoodWise. All rights reserved.
+</footer>
+
+  </main>
+
+</div>
+{% endblock %}

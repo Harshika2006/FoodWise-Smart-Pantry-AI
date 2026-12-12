@@ -1,0 +1,36 @@
+{% extends "app_shell.html" %}
+{% block title %}Home — FoodWise{% endblock %}
+{% block app_content %}
+<section class="page-heading">
+  <p class="eyebrow">YOUR PANTRY AT A GLANCE</p>
+  <h1>Good to see you, {{ session.get('first_name','there') }} </h1>
+  <p class="muted">Let's make something lovely with what you already have.</p>
+</section>
+<section class="stats-grid">
+  <article class="stat-card stat-primary"><div class="stat-icon">▤</div><p>Total pantry items</p><strong>{{ items|length }}</strong><span>things in your kitchen</span></article>
+  <article class="stat-card"><div class="stat-icon">◷</div><p>Expiring soon</p><strong>{{ expiring|length }}</strong><span>within the next 5 days</span></article>
+  <article class="stat-card"><div class="stat-icon">♡</div><p>Past expiry</p><strong>{{ expired|length }}</strong><span>check these items</span></article>
+</section>
+<div class="section-heading"><div><p class="eyebrow">DON'T LET IT GO TO WASTE</p><h2>Use these up soon</h2></div><a class="text-link" href="{{ url_for('pantry') }}">View pantry →</a></div>
+{% if expiring %}
+  <section class="item-card-grid">
+  {% for item in expiring %}
+    <article class="mini-item">
+      <div class="food-placeholder"></div><div class="mini-item-content"><h3>{{ item.name }}</h3><p>{{ item.quantity }}</p><span class="expiry-chip">{{ item.expiry_date }} · {{ item.status if item.status else '' }}</span></div>
+    </article>
+  {% endfor %}
+  </section>
+{% else %}
+  <div class="empty-state compact-empty"><span>☀</span><h3>Nothing urgent right now</h3><p>Add expiry dates to your pantry items and we'll help you use them in time.</p><a class="text-link" href="{{ url_for('pantry') }}">Add pantry items →</a></div>
+{% endif %}
+<div class="section-heading meals-heading"><div><p class="eyebrow">A LITTLE INSPIRATION</p><h2>Meals to make next</h2></div><a class="text-link" href="{{ url_for('meals') }}">See all meals →</a></div>
+{% if meals %}
+<section class="recipe-grid">
+{% for meal in meals %}
+  <article class="recipe-card"><div class="recipe-art">{{ ['🥗','🍲','🥙'][loop.index0 % 3] }}</div><div class="recipe-body"><span class="recipe-kicker">{% if meal.soon_matches %}USES EXPIRING ITEMS{% else %}PANTRY MATCH{% endif %}</span><h3>{{ meal.name }}</h3><p>{{ meal.matched|join(', ') }}</p><div class="recipe-meta"><span>Prep {{ meal.prep if meal.prep and meal.prep|string != 'nan' else '—' }} min</span><span>Cook {{ meal.cook if meal.cook and meal.cook|string != 'nan' else '—' }} min</span></div></div></article>
+{% endfor %}
+</section>
+{% else %}
+<div class="empty-state"><span>♨</span><h3>Your next favourite meal is waiting</h3><p>Add a few ingredients to My Pantry. We'll match them with recipes from your food dataset.</p><a class="pill-button small-pill" href="{{ url_for('pantry') }}">Add ingredients</a></div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Log in — FoodWise{% endblock %}
+{% block body_class %}auth-page{% endblock %}
+{% block content %}
+<main class="auth-shell login-shell">
+  <a class="small-brand" href="{{ url_for('index') }}">FOODWISE <span>Smart Pantry AI</span></a>
+  <h1 class="auth-title">Log in</h1>
+  <form class="auth-form login-form" method="post" action="{{ url_for('login') }}">
+    <label>Email id
+      <input name="email" type="email" autocomplete="email" required value="{{ request.form.get('email','') }}">
+    </label>
+    <label>Password
+      <input name="password" type="password" autocomplete="current-password" required>
+    </label>
+    <button class="pill-button form-button" type="submit">Log in</button>
+  </form>
+  <p class="auth-switch">New to FoodWise? <a href="{{ url_for('signup') }}">Create an account</a></p>
+</main>
+{% endblock %}
