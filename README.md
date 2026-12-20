@@ -1,4 +1,4 @@
-# FoodWise – Smart Pantry AI
+# FoodWise – Smart Pantry Management System
 
 FoodWise is a web application that helps users manage their groceries, track expiry dates and discover recipes using ingredients they already have.
 
