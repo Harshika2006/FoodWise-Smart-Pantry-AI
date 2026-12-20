@@ -60,12 +60,6 @@ FoodWise-Smart-Pantry-AI/
 ├── requirements.txt
 ├── static/
 ├── templates/
-├── ss/
-│   ├── front page.PNG
-│   ├── dashboard.PNG
-│   ├── pantry.PNG
-│   ├── recipe.PNG
-│   └── scan receipt.PNG
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -119,28 +113,6 @@ Open the following address in your browser:
 http://127.0.0.1:5000/
 
 Create an account to start using FoodWise.
-
-## Application Screenshots
-
-### Welcome Page
-
-![Welcome Page](ss/front%20page.PNG)
-
-### Dashboard
-
-![Dashboard](ss/dashboard.PNG)
-
-### Pantry Management
-
-![Pantry Management](ss/pantry.PNG)
-
-### Meal Recommendations
-
-![Meal Recommendations](ss/recipe.PNG)
-
-### Receipt Scanner
-
-![Receipt Scanner](ss/scan%20receipt.PNG)
 
 ## Current Limitations
 
